@@ -1,5 +1,5 @@
 from rest_framework.views import exception_handler
-from utils.constants import *
+from utils.constants import RESPONSE_KEY_MESSAGE, RESPONSE_KEY_DETAIL, RESPONSE_KEY_DATA, RESPONSE_KEY_STATUS_CODE, RESPONSE_KEY_RESPONSE_DATA
 
 
 
