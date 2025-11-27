@@ -1,5 +1,3 @@
-
-from urllib import request
 from rest_framework.views import exception_handler
 from utils.constants import *
 
